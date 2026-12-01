@@ -1,0 +1,306 @@
+{
+  "schema": "final-road-work-v1",
+  "payloadVersion": 2,
+  "course": "CS110",
+  "name": "Ruby East",
+  "work": {
+    "project": "Watch the WareHouse",
+    "projectDescription": "You have to make sure nothing in the warehouse gets stolen by any criminals.",
+    "path": "arcade",
+    "selected": [
+      "save",
+      "settings",
+      "inventory",
+      "dialogue",
+      "access",
+      "modular",
+      "defense"
+    ],
+    "engine": "Unity / C#",
+    "environmentTest": true,
+    "gitEvidence": "Everything works just right.",
+    "ai": "Chatgpt",
+    "aiVerify": "Double check the coding, see if everything works",
+    "notes": "I can bring artwork into the mix.",
+    "plan": "I chose this story because it has a simple premise and it easily incorporates to arcade loop well.",
+    "availability": "",
+    "service": "",
+    "supportMode": "closed",
+    "role": "Developer",
+    "board": {
+      "nodes": [
+        {
+          "id": "2afcecf4-6a18-4e64-9e08-b3f25480499a",
+          "kind": "box",
+          "x": 0,
+          "y": 138.75,
+          "w": 150,
+          "h": 70,
+          "text": "Goal: working project",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "53925010-4ad9-4f84-9caa-741319a320eb",
+          "kind": "box",
+          "x": 155.83333333333326,
+          "y": 184.58333333333348,
+          "w": 150,
+          "h": 70,
+          "text": "Inputs: code + assets",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "10088913-0347-46ce-be38-9986ef2907b2",
+          "kind": "box",
+          "x": 410.4166666666665,
+          "y": 188.75,
+          "w": 150,
+          "h": 70,
+          "text": "Build: core interaction",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "20b47984-41ef-480b-8ad0-7ad581f5028f",
+          "kind": "box",
+          "x": 612.9166666666665,
+          "y": 192.91666666666674,
+          "w": 150,
+          "h": 70,
+          "text": "Test: expected behavior",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "beacf483-3b90-4659-a865-ffda0c94d11d",
+          "kind": "box",
+          "x": 810.208333333333,
+          "y": 157.5,
+          "w": 150,
+          "h": 70,
+          "text": "Deliver: source + evidence",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "2afcecf4-6a18-4e64-9e08-b3f25480499a",
+          "to": "53925010-4ad9-4f84-9caa-741319a320eb"
+        },
+        {
+          "from": "53925010-4ad9-4f84-9caa-741319a320eb",
+          "to": "10088913-0347-46ce-be38-9986ef2907b2"
+        },
+        {
+          "from": "10088913-0347-46ce-be38-9986ef2907b2",
+          "to": "20b47984-41ef-480b-8ad0-7ad581f5028f"
+        },
+        {
+          "from": "20b47984-41ef-480b-8ad0-7ad581f5028f",
+          "to": "beacf483-3b90-4659-a865-ffda0c94d11d"
+        }
+      ],
+      "strokes": []
+    },
+    "huddle": {
+      "stage": 2,
+      "returned": true,
+      "goal": "A working scene where the player can interact with certain thing around themselves.",
+      "personal": "In my role, I will understand where everything goes and how everything works.",
+      "questions": "None for now."
+    },
+    "evidence": {},
+    "dailyDraft": {
+      "meeting": "",
+      "worked": "",
+      "next": "",
+      "blocker": "",
+      "evidence": ""
+    },
+    "requirements": [
+      {
+        "id": "core",
+        "code": "R01",
+        "title": "Working project foundation",
+        "evidence": "Working source and build (60); authored program logic (35); meaningful tests (20); run guide and evidence map (20); individual explanation (15)."
+      },
+      {
+        "id": "save",
+        "code": "R02",
+        "title": "Save and restore progress",
+        "evidence": "Save meaningful state; close and reopen the program; demonstrate correct restoration and invalid-file handling."
+      },
+      {
+        "id": "settings",
+        "code": "R04",
+        "title": "Settings that persist",
+        "evidence": "Provide useful settings, validate changes, save them and demonstrate restoration. This must extend beyond the same progress data."
+      },
+      {
+        "id": "inventory",
+        "code": "R05",
+        "title": "Inventory or structured collection",
+        "evidence": "Add, remove and inspect structured items. Test limits and invalid actions."
+      },
+      {
+        "id": "dialogue",
+        "code": "R06",
+        "title": "Reusable dialogue or interaction system",
+        "evidence": "Use data-driven interactions in more than one situation; show how new content can be added."
+      },
+      {
+        "id": "access",
+        "code": "R08",
+        "title": "Accessible controls and interface",
+        "evidence": "Demonstrate keyboard access, readable contrast, clear feedback and one user-tested accessibility improvement."
+      },
+      {
+        "id": "modular",
+        "code": "R09",
+        "title": "Modular architecture",
+        "evidence": "Show a module/class diagram, clear responsibilities and a change made without rewriting unrelated systems."
+      },
+      {
+        "id": "defense",
+        "code": "R14",
+        "title": "Architecture defense and maintenance guide",
+        "evidence": "Individually explain unfamiliar code sections, trace data flow and make a small requested change."
+      }
+    ],
+    "tasks": [
+      {
+        "id": "578bcea4-30e2-41f2-88d0-bc14fe0ba8cb",
+        "title": "Work on concept sketches",
+        "owner": "Ruby East",
+        "due": "2026-11-20T15:02",
+        "done": false,
+        "result": "",
+        "description": "Nothing yet.",
+        "nodeId": "",
+        "dependsOn": []
+      }
+    ],
+    "dailyNotes": []
+  },
+  "team": {
+    "name": "Warehouse Security Robot",
+    "mode": "solo",
+    "project": "Watch the WareHouse",
+    "projectRepo": "https://github.com/pepbyte-bepp/Rueben-final-repository.git",
+    "members": [
+      {
+        "name": "Ruby East",
+        "role": "Developer"
+      }
+    ]
+  },
+  "sharedPlan": {
+    "goal": "A working scene where the player can interact with certain thing around themselves.",
+    "plan": "I chose this story because it has a simple premise and it easily incorporates to arcade loop well.",
+    "board": {
+      "nodes": [
+        {
+          "id": "2afcecf4-6a18-4e64-9e08-b3f25480499a",
+          "kind": "box",
+          "x": 0,
+          "y": 138.75,
+          "w": 150,
+          "h": 70,
+          "text": "Goal: working project",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "53925010-4ad9-4f84-9caa-741319a320eb",
+          "kind": "box",
+          "x": 155.83333333333326,
+          "y": 184.58333333333348,
+          "w": 150,
+          "h": 70,
+          "text": "Inputs: code + assets",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "10088913-0347-46ce-be38-9986ef2907b2",
+          "kind": "box",
+          "x": 410.4166666666665,
+          "y": 188.75,
+          "w": 150,
+          "h": 70,
+          "text": "Build: core interaction",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "20b47984-41ef-480b-8ad0-7ad581f5028f",
+          "kind": "box",
+          "x": 612.9166666666665,
+          "y": 192.91666666666674,
+          "w": 150,
+          "h": 70,
+          "text": "Test: expected behavior",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "beacf483-3b90-4659-a865-ffda0c94d11d",
+          "kind": "box",
+          "x": 810.208333333333,
+          "y": 157.5,
+          "w": 150,
+          "h": 70,
+          "text": "Deliver: source + evidence",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "2afcecf4-6a18-4e64-9e08-b3f25480499a",
+          "to": "53925010-4ad9-4f84-9caa-741319a320eb"
+        },
+        {
+          "from": "53925010-4ad9-4f84-9caa-741319a320eb",
+          "to": "10088913-0347-46ce-be38-9986ef2907b2"
+        },
+        {
+          "from": "10088913-0347-46ce-be38-9986ef2907b2",
+          "to": "20b47984-41ef-480b-8ad0-7ad581f5028f"
+        },
+        {
+          "from": "20b47984-41ef-480b-8ad0-7ad581f5028f",
+          "to": "beacf483-3b90-4659-a865-ffda0c94d11d"
+        }
+      ],
+      "strokes": []
+    },
+    "tasks": [
+      {
+        "id": "578bcea4-30e2-41f2-88d0-bc14fe0ba8cb",
+        "title": "Work on concept sketches",
+        "owner": "Ruby East",
+        "due": "2026-11-20T15:02",
+        "done": false,
+        "result": "",
+        "description": "Nothing yet.",
+        "nodeId": "",
+        "dependsOn": []
+      }
+    ]
+  },
+  "completedReports": []
+}
